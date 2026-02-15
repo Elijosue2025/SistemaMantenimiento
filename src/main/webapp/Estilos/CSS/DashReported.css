@@ -1,0 +1,48 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 20-dic-2023, 17:40:34
+    Author     : Usuario
+*/
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #060b01;
+    overflow: hidden;
+    width: 100%;
+}
+
+.navbar a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: background-color 0.3s;
+}
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.content {
+    margin-top: 50px; /* Ajusta según el tamaño de tu barra de navegación */
+                background-color: #f5f5f5;
+
+}
+
+iframe {
+    width: 100%;
+    height: 700px;
+    border: 0;
+}

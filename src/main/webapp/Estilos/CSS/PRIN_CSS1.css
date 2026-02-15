@@ -1,0 +1,100 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 31 ene 2024, 01:33:11
+    Author     : elijo
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100%;
+
+}
+
+
+.navbar {
+    height: 100%;
+    width: 200px;
+    position: fixed;
+    background-color: #333;
+    padding-top: 20px;
+}
+
+.navbar a {
+    padding: 16px;
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    display: block;
+}
+
+.navbar a:hover {
+    background-color: #ddd;
+    color: black;
+}
+
+.content {
+    margin-left: 200px;
+    padding-top: 1px; /* Ajuste para el encabezado */
+}
+
+.IframeContent {
+    width: 100vh;
+    height: 100vh; /* 100px para la altura del encabezado y la barra de navegación */
+    border: none;
+}
+
+/* Resto del CSS... */
+
+
+
+
+
+
+.headerPrin {
+    background-color: #0dcaf0;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: #000000;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.navItem {
+    margin-right: 1rem;
+    justify-content: left;
+}
+
+.naviOptios {
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+a:hover {
+    color: #0070c9;
+}
+
+
+
+

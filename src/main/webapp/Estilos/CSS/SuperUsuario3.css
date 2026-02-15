@@ -1,0 +1,185 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 21 ene 2024, 12:57:09
+    Author     : elijo
+*/
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+    display: flex;
+}
+
+.container {
+    display: flex;
+    flex-grow: 1; /* Asegura que el contenedor ocupe todo el espacio disponible */
+}
+
+.user-info {
+    width: 180px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-right: 20px;
+    height: 280px;
+    padding: 20px;
+    position: -webkit-sticky; /* Para navegadores basados en WebKit */
+    position: sticky;
+    top: 20px; /* Puedes ajustar la distancia desde la parte superior según tus necesidades */
+}
+
+.content {
+    flex-grow: 1;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: auto; /* Añadido para gestionar el desplazamiento en el contenido */
+}
+
+/* Resto de tu CSS sin cambios */
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.user-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #fefefe;
+    padding: 8px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+span {
+    font-size: 14px;
+    color: #333;
+}
+
+.info-label {
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+.dashboard-container {
+    display: flex;
+    flex-wrap: wrap; /* Cambiado a flex-wrap para permitir el ajuste vertical */
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.dashboard-section {
+    flex: 1;
+    min-width: calc(27.33% - 20px); /* Establece el ancho mínimo para tres secciones en una fila */
+    max-width: calc(27.33% - 20px); /* Establece el ancho máximo para tres secciones en una fila */
+    margin-bottom: 20px; /* Añadido espacio inferior entre las secciones */
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    margin: 0;
+}
+
+.icons i {
+    margin-right: 10px;
+}
+
+.status-section {
+    margin-top: 20px;
+}
+
+.status-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.status-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+.button-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px; /* Espacio entre los botones y el contenido principal */
+    align-items: flex-end; /* Coloca los elementos al final del contenedor */
+    margin-top: auto; /* Para empujar el contenedor hacia la parte inferior del contenedor principal */
+
+}
+
+
+
+.permission-button, .cancel-button, .actualizar-button {
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border 0.3s;
+}
+
+/* Estilos específicos para el botón de Eliminar */
+.actualizar-button {
+    background-color: #ffffff; /* Blanco */
+    color: #000000; /* Negro */
+    border: 1px solid #000000; /* Borde negro */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Estilos específicos para el botón de Agregar */
+.cancel-button {
+    background-color: #333; /* Negro */
+    color: #ffffff; /* Blanco */
+    border: 1px solid #000000; /* Borde negro */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Estilos específicos para el botón de Actualizar */
+.permission-button {
+    background-color: #0dcaf0; /* Azul */
+    color: #ffffff; /* Blanco */
+    border: 1px solid #007bff; /* Borde azul */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Efecto de hover para todos los botones */
+.permission-button:hover, .cancel-button:hover, .actualizar-button:hover {
+    background-color: #ddd; /* Gris oscuro */
+    color: #000000; /* Negro */
+    border: 1px solid #000000; /* Borde negro */
+}

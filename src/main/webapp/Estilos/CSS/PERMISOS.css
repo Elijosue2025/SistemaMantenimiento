@@ -1,0 +1,218 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 1 dic 2023, 10:18:27
+    Author     : elijo
+*/
+
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales */
+.registrar-btn {
+    display: block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.registrar-btn:hover {
+    background-color: #2980b9;
+}
+
+/* Estilos del dashboard */
+.dashboard-container {
+    display: flex;
+    margin: 12px auto;
+    gap: 20px;
+}
+
+.dashboard-section {
+    flex: 1;
+    padding: 10px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 80px;
+}
+
+.section-title h2 {
+    margin-right: 14px;
+    font-size: 20px;
+}
+
+.icons i {
+    margin-right: 10px;
+}
+
+.status-section {
+    margin-top: 20px;
+}
+
+.status-title {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.status-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.permission-button {
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Estilos del contenido del dashboard */
+.DashcboardContent {
+    width: 100%;
+    max-width: 1400px;
+    height: 5rem;
+    padding: 0 2%;
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Estilos de la sección de horario semanal */
+.horario-semanal {
+    max-width: 1400px;
+    margin: 10px auto;
+    background-color: #fff;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+}
+
+.titulo {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Estilos de los días de la semana */
+.dia-semana {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.dia-titulo {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.dia-mes {
+    margin-top: 5px;
+    color: #666;
+}
+
+/* Estilos de elementos específicos dentro de los días de la semana */
+.jornada-intensiva {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-color: #3498db;
+    color: #fff;
+    text-align: center;
+    line-height: 20px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+.user-info {
+    width: 180px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-right: 20px;
+    height: 280px;
+    padding: 20px;
+    position: -webkit-sticky; /* Para navegadores basados en WebKit */
+    position: sticky;
+    top: 20px; /* Puedes ajustar la distancia desde la parte superior según tus necesidades */
+}
+
+
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.user-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #fefefe;
+    padding: 8px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.info-label {
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+span {
+    font-size: 12px;
+}
+.permission-button, .cancel-button {
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.cancel-button{
+
+    background-color: #e91e63;
+
+}
+.permission-button{
+    background-color: #3498db;
+
+}

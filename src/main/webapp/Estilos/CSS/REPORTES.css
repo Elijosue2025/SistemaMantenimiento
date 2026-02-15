@@ -1,0 +1,121 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 20-dic-2023, 17:21:22
+    Author     : Usuario
+*/
+
+ /* Estilos para la tabla */
+  table {
+    
+    margin: auto;
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    border-collapse: collapse;
+    border: 5px solid;
+    transition: all 0.3s ease;
+    text-align: center;
+    color: #0a0a0ab4;
+    border-color: rgb(44, 68, 68);
+    border: 1px solid black;
+  }
+  .Tablas{
+    overflow-y: scroll;
+  
+  }
+  /*Inclinadas*/
+  
+  .Tablas thead th span {
+    display: inline-block;
+    transform: rotate(270deg);
+    transform-origin: center;
+    text-align: vertical;
+    white-space: nowrap;
+    width: 10px;
+    color: #121313;
+    border-radius: 5%;  
+  }
+  
+  th, td {
+    
+    padding: 10px;
+    border-bottom: 2px solid #e35c5c;
+    border: 1px solid black;
+  }
+  
+  th {
+    
+    text-align: center;
+    padding-top: 10%;
+    width: 100%;
+    padding-bottom: 10px;
+    background-color: #6ddff0;
+  }
+  th.pintar-header{
+    background-color: #1aee8f;
+  }
+  
+  .optionsbutton{
+    /*Realineamiento del boton Opciones*/
+    max-width: 200px;
+    width: 100%;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #52eba6;
+    text-align: center;
+    
+  }
+  
+  /*Pantalla pequeña prieba*/
+  /* Estilos para pantallas pequeñas */
+  @media screen and (max-width: 768px) {
+    /* Reducir el tamaño del texto y ajustar el espaciado */
+    body {
+      font-size: 1px;
+      padding: 2%;
+      padding-top: 2%;
+    }
+    /*Nav00*/
+    .menu {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    position: relative;
+  }
+  
+  .menu a {
+    border-bottom: none;
+    padding: 5px 0;
+    text-align: center;
+  }
+    
+    .add-button,
+    .options-button,
+    .search-button {
+      font-size: 10px;
+      padding: 8px 16px;
+      margin-right: 0;
+      margin-bottom: 8px;
+  
+      
+    }
+    
+    /* Hacer que la tabla sea más pequeña y ajustar el espaciado */
+    table {
+      font-size: 10px;
+      padding: 10px;
+      
+    }
+    
+    th{
+      padding: auto;
+    }
+    td {
+      padding: 6px;
+    }
+  }

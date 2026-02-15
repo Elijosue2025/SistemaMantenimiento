@@ -1,0 +1,186 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 13 feb. 2026, 13:02:40
+    Author     : Josue
+*/
+/*
+    Created on : 13 feb. 2026, 13:02:40
+    Author : Josue
+*/
+/* PagInicio.css - Custom styles for DashboardNovusnet */
+/* General body and wrapper styles */
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f3f5;
+    overflow: hidden; /* Prevent scroll on body */
+}
+.wrapper {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+/* Sidebar styles - White background with dark text, hover gray with white text */
+.sidebar {
+    width: 250px;
+    background-color: #fff; /* White background */
+    color: #333; /* Dark text */
+    transition: transform 0.3s ease-in-out;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    overflow-y: auto;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for separation */
+}
+.sidebar-content {
+    padding: 1rem;
+}
+.sidebar-brand {
+    font-size: 1.5rem;
+    color: #333; /* Dark text */
+    text-decoration: none;
+    display: block;
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6; /* Light border */
+}
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.sidebar-header {
+    font-size: 0.875rem;
+    color: #666; /* Medium gray */
+    padding: 1rem 1.5rem 0.5rem;
+}
+.sidebar-item {
+    margin-bottom: 0.5rem;
+}
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    color: #333; /* Dark text */
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+.sidebar-link:hover {
+    background-color: #ccc; /* Gray hover */
+    color: #fff; /* White text on hover */
+}
+.sidebar-link i {
+    margin-right: 1rem;
+}
+.sidebar.active {
+    transform: translateX(0) !important;
+}
+/* Main content styles */
+.main {
+    flex: 1;
+    margin-left: 250px; /* Equal to sidebar width */
+    transition: margin-left 0.3s ease-in-out;
+    background-color: #fff;
+}
+.main.collapsed {
+    margin-left: 0;
+}
+/* Navbar styles - Soft blue background */
+.navbar {
+    background-color: #53b5e9 !important; /* Soft blue */
+    border-bottom: 1px solid #87ceeb; /* Slightly darker border */
+    padding: 0.75rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.sidebar-toggle {
+    cursor: pointer;
+    font-size: 1.25rem;
+    color: #333; /* Dark hamburger icon */
+    transition: color 0.2s;
+}
+.sidebar-toggle:hover {
+    color: #fff; /* White on hover */
+}
+.navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+.navItem {
+    margin-left: 1rem;
+}
+.nav-link-custom {
+    color: #333; /* Dark text */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+.nav-link-custom:hover {
+    background-color: #87ceeb; /* Darker soft blue hover */
+    color: #fff; /* White text on hover */
+}
+.nav-link-custom i {
+    margin-right: 0.5rem;
+}
+/* Content and iframe styles */
+.content {
+    overflow: hidden;
+}
+#iframeContent {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+/* Responsive styles for mobile */
+@media (max-width: 991px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+    .main {
+        margin-left: 0;
+    }
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    /* Overlay for sidebar when open on mobile */
+    .wrapper.active::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+    }
+}
+/* Additional styles for icons and other elements */
+[data-feather] {
+    width: 1em;
+    height: 1em;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+}
+/* Current time styles */
+#current-time {
+    font-weight: 600;
+}
