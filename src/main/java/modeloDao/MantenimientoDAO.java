@@ -293,6 +293,55 @@ public class MantenimientoDAO {
         em.close();
     }
 }
+   //reporte
+   public List<MantenimientoDTO> obtenerPorFecha(LocalDate fecha) {
+    EntityManager em = emf.createEntityManager();
+    try {
+        TypedQuery<MantenimientoDTO> query = em.createQuery(
+            "SELECT new modelo.MantenimientoDTO(" +
+            "m.id, m.fecha, m.problema, m.diagnostico, m.trabajoRecibido, " +
+            "v.id, v.placa, v.marca, v.modelo, v.anio, " +
+            "c.id, c.cedula, c.nombre, c.apellido, c.telefono, " +
+            "t.id, t.cedulaRuc, t.razonSocial, t.correo, t.direccion" +
+            ") FROM Mantenimiento m " +
+            "JOIN m.vehiculo v " +
+            "JOIN m.conductor c " +
+            "JOIN m.tecnico t " +
+            "WHERE m.fecha = :fecha " +
+            "ORDER BY m.fecha DESC",
+            MantenimientoDTO.class
+        );
+        query.setParameter("fecha", fecha);
+        return query.getResultList();
+    } finally {
+        em.close();
+    }
+}
+
+public List<MantenimientoDTO> obtenerPorTecnicoYFecha(Integer idTecnico, LocalDate fecha) {
+    EntityManager em = emf.createEntityManager();
+    try {
+        TypedQuery<MantenimientoDTO> query = em.createQuery(
+            "SELECT new modelo.MantenimientoDTO(" +
+            "m.id, m.fecha, m.problema, m.diagnostico, m.trabajoRecibido, " +
+            "v.id, v.placa, v.marca, v.modelo, v.anio, " +
+            "c.id, c.cedula, c.nombre, c.apellido, c.telefono, " +
+            "t.id, t.cedulaRuc, t.razonSocial, t.correo, t.direccion" +
+            ") FROM Mantenimiento m " +
+            "JOIN m.vehiculo v " +
+            "JOIN m.conductor c " +
+            "JOIN m.tecnico t " +
+            "WHERE m.tecnico.id = :idTecnico AND m.fecha = :fecha " +
+            "ORDER BY m.fecha DESC",
+            MantenimientoDTO.class
+        );
+        query.setParameter("idTecnico", idTecnico);
+        query.setParameter("fecha", fecha);
+        return query.getResultList();
+    } finally {
+        em.close();
+    }
+}
     /**
      * Obtiene los últimos N mantenimientos
      */

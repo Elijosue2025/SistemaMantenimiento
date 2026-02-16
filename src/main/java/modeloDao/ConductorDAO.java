@@ -153,6 +153,9 @@ public class ConductorDAO {
             em.close();
         }
     }
+    
+    
+    
    
     /**
      * Cuenta total de conductores

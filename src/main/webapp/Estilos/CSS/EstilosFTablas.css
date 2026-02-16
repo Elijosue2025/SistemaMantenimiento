@@ -1,0 +1,173 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 16 feb. 2026, 12:39:28
+    Author     : Josue
+*/
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Contenedor con scroll horizontal */
+.Tablas {
+    padding-bottom: 20px;
+    overflow-x: auto; /* Scroll horizontal */
+    overflow-y: visible;
+    width: 100%;
+    /* Personalizar scrollbar */
+    scrollbar-width: thin;
+    scrollbar-color: #34495e #ecf0f1;
+}
+
+/* Scrollbar personalizado para Chrome/Safari/Edge */
+.Tablas::-webkit-scrollbar {
+    height: 12px; /* Altura del scrollbar horizontal */
+}
+
+.Tablas::-webkit-scrollbar-track {
+    background: #ecf0f1;
+    border-radius: 10px;
+}
+
+.Tablas::-webkit-scrollbar-thumb {
+    background: #34495e;
+    border-radius: 10px;
+}
+
+.Tablas::-webkit-scrollbar-thumb:hover {
+    background: #2c3e50;
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.search {
+    margin: 30px auto;
+    text-align: center;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    max-width: 95%;
+}
+
+.search label {
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 1.1em;
+}
+
+.search select, .search input[type="date"] {
+    margin-right: 10px;
+    min-width: 250px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.search button {
+    min-width: 150px;
+}
+
+.report-title {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 2em;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+.no-data {
+    text-align: center;
+    padding: 50px;
+    font-size: 1.3em;
+    color: #7f8c8d;
+}
+
+/* Tabla con ancho mínimo para forzar scroll */
+table {
+    width: 100%;
+    min-width: 2000px; /* Ancho mínimo para activar scroll */
+    border-collapse: collapse;
+    background: white;
+}
+
+table thead th {
+    background-color: #34495e;
+    color: white;
+    padding: 12px 8px;
+    text-align: left;
+    white-space: nowrap; /* Evita que el texto se corte */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+table tbody td {
+    padding: 10px 8px;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap; /* Evita que el texto se corte */
+}
+
+table tbody tr:hover {
+    background-color: #ecf0f1;
+}
+
+/* Primera columna fija (Nº) */
+table th:first-child,
+table td:first-child {
+    position: sticky;
+    left: 0;
+    background-color: #34495e;
+    color: white;
+    z-index: 5;
+    min-width: 50px;
+}
+
+table tbody td:first-child {
+    background-color: #f8f9fa;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* Mensaje de scroll hint */
+.scroll-hint {
+    text-align: center;
+    color: #7f8c8d;
+    font-size: 0.9em;
+    margin-top: 10px;
+    padding: 10px;
+    background: #fff3cd;
+    border-radius: 5px;
+    border: 1px solid #ffc107;
+}
+
+/* Responsive: mejorar en pantallas pequeñas */
+@media (max-width: 768px) {
+    .search select, .search input[type="date"] {
+        min-width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .search button {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    table thead th,
+    table tbody td {
+        padding: 8px 5px;
+    }
+}

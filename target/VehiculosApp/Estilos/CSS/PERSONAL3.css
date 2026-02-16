@@ -1,0 +1,692 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 4 feb 2024, 04:23:48
+    Author     : elijo
+*/
+
+
+/*Body de Estudiantes*/
+body {
+    color: #060b01;
+    text-align: center;
+}
+
+/*Para el loco*/
+.MenuLogoBar {
+    display: flex;
+    align-items: center;
+    max-width: 100%;
+    overflow: hidden;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.MenuLogoBar img {
+    width: 160px !important;
+    height: 40px !important;
+    float: left !important;
+}
+
+/* Estilos para el botón "Agregar" */
+
+
+.add-button,
+
+.search-button {
+    background-color: #53b5e9;
+    color: #ffffff ;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    float: right;
+    text-decoration: none;
+
+
+    /*Menu Nav*/
+}
+
+.Regresarbtn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    float: right;
+    text-decoration: none;
+    background-color: #0f8ceb;
+}
+
+.headerPrin {
+    background-color: #6ddff0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: #000000;
+}
+
+.nav {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+
+.navItem {
+    margin-right: 1rem;
+    justify-content: left;
+}
+
+.naviOptios {
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.button-container {
+    display: flex;
+    align-items: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+
+}
+
+
+
+.button-container a {
+    text-decoration: none;
+    color: #ffffff
+}
+
+.options-button {
+    max-width: 120px;
+    padding-bottom: 10px;
+    background-color: #6ddff0 ;
+    text-decoration: none;
+color: #000000 !important;
+
+}
+
+
+.add-button:hover,
+.search-button:hover {
+    background-color: #6ddff0;
+}
+
+.options {
+    position: relative;
+    border-bottom: #52eba6;
+    display: flex;
+    align-items: center;
+    border: none;
+
+}
+
+.search {
+    position: relative;
+    padding: 1%;
+    flex-grow: 1;
+}
+
+input[type="text"] {
+    padding: 10px;
+    margin-right: 10px;
+    border: none;
+    border-bottom: 1px solid #333;
+    outline: none;
+    /*Poner a la derecha*/
+    float: right;
+}
+
+
+
+/* Estilos para la tabla */
+table {
+
+    margin: auto;
+    max-width: 800px;
+    width: 100%;
+    padding: 20px;
+    border-collapse: collapse;
+    border: 5px solid;
+    transition: all 0.3s ease;
+    text-align: center;
+    color: #0a0a0ab4;
+    border-color: rgb(44, 68, 68);
+    border: 1px solid black;
+
+}
+
+.Tablas {
+    overflow-x: scroll;
+    bottom: 10px;
+    left: 0;
+    right: 0;
+    /* width: 100%; (Si quieres que la tabla ocupe todo el ancho disponible) */
+}
+
+
+/*Inclinadas*/
+
+.Tablas thead th span {
+    display: inline-block;
+    transform: rotate(270deg);
+    transform-origin: center;
+    text-align: vertical;
+    white-space: nowrap;
+    width: 10px;
+    color: #121313;
+
+    border-radius: 5%;
+}
+
+th,
+td {
+
+    padding: 10px;
+    border-bottom: 2px solid #e35c5c;
+    border: 1px solid black;
+}
+
+th {
+
+    text-align: center;
+    padding-top: 10%;
+    width: 100%;
+    padding-bottom: 10px;
+    background-color: #6ddff0;
+}
+
+th.pintar-header {
+    background-color: #ddd;
+}
+
+.optionsbutton {
+    /*Realineamiento del boton Opciones*/
+    max-width: 200px;
+    width: 100%;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #52eba6;
+    text-align: center;
+
+}
+
+/*Pantalla pequeña prieba*/
+/* Estilos para pantallas pequeñas */
+@media screen and (max-width: 768px) {
+
+    /* Reducir el tamaño del texto y ajustar el espaciado */
+    body {
+        font-size: 1px;
+        padding: 2%;
+        padding-top: 2%;
+    }
+
+    /*Nav00*/
+    .menu {
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        position: relative;
+    }
+
+    .menu a {
+        border-bottom: none;
+        padding: 5px 0;
+        text-align: center;
+    }
+
+    .add-button,
+    .options-button,
+    .search-button {
+        font-size: 10px;
+        padding: 8px 16px;
+        margin-right: 0;
+        margin-bottom: 8px;
+
+
+    }
+
+    /* Hacer que la tabla sea más pequeña y ajustar el espaciado */
+    table {
+        font-size: 10px;
+        padding: 10px;
+
+    }
+
+    th {
+        padding: auto;
+    }
+
+    td {
+        padding: 6px;
+    }
+}
+/* Estilos para el modal unificado */
+.modal {
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content {
+    border: none !important;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.modal-body {
+    padding: 0;
+    background: #f8f9fa;
+}
+
+/* Contenedor unificado */
+.unified-container {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+/* Sección de búsqueda integrada */
+.search-section {
+    background: #6ddff0;
+    padding: 15px 20px;
+    border-bottom: 2px solid #53b5e9;
+}
+
+.search-section form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.options-button {
+    background-color: white;
+    color: #333;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    min-width: 180px;
+    flex: 1;
+}
+
+.search-section input[type="text"] {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    flex: 2;
+    min-width: 200px;
+    margin-right: 0;
+    float: none;
+}
+
+.search-button {
+    background-color: #53b5e9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #4a9ed4;
+}
+
+/* Header del servicio */
+.service-header {
+    background: #6ddff0;
+    padding: 15px 20px;
+    border-bottom: 1px solid #53b5e9;
+    text-align: center;
+}
+
+.service-header h5 {
+    margin: 0;
+    color: #333;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Formulario del servicio */
+.service-form {
+    padding: 25px;
+    background: white;
+}
+
+/* Labels unificados */
+.form-label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-label i {
+    color: #53b5e9;
+    margin-right: 8px;
+}
+
+/* Form controls */
+.form-control {
+    border: 2px solid #e9ecef;
+    border-radius: 5px;
+    padding: 10px 15px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-control:focus {
+    border-color: #53b5e9;
+    box-shadow: 0 0 0 0.2rem rgba(83, 181, 233, 0.25);
+    outline: none;
+}
+
+.form-control-lg {
+    padding: 12px 15px;
+    font-size: 16px;
+}
+
+/* Información del cliente */
+.client-info {
+    background: #e3f2fd;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #0277bd;
+}
+
+.filter-badge {
+    background: #53b5e9;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+/* Mensaje de advertencia */
+.warning-message {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    color: #856404;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.warning-message a {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+.warning-message a:hover {
+    text-decoration: underline;
+}
+
+/* Checkbox personalizado */
+.checkbox-container {
+    background: #f8f9fa;
+    border: 2px solid #e9ecef;
+    border-radius: 5px;
+    padding: 15px;
+    transition: border-color 0.3s;
+}
+
+.checkbox-container:hover {
+    border-color: #53b5e9;
+}
+
+.checkbox-container input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+}
+
+.checkbox-container label {
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.checkbox-container small {
+    color: #6c757d;
+    font-size: 12px;
+}
+
+/* Input group */
+.input-group-text {
+    background: #53b5e9;
+    color: white;
+    border: 2px solid #53b5e9;
+    font-weight: bold;
+}
+
+/* Form text */
+.form-text {
+    color: #6c757d;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .unified-container {
+        margin: 10px;
+    }
+    
+    .search-section form {
+        flex-direction: column;
+    }
+    
+    .options-button,
+    .search-section input[type="text"] {
+        width: 100%;
+        min-width: auto;
+        margin-bottom: 10px;
+    }
+    
+    .service-form {
+        padding: 15px;
+    }
+}
+
+/* Eliminar bordes negros globalmente */
+* {
+    border-color: #e9ecef !important;
+}
+
+.modal form {
+    border: none !important;
+}
+
+.modal-content {
+    border: none !important;
+}
+
+/* Estilos para el modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+/* Estilos para el contenido del modal */
+.modal form {
+    background-color: #fefefe;
+    margin: 5% auto;
+    border: 30px solid #888;
+    width: 80%;
+    max-width: 1000px;
+    border-radius: 5px;
+}
+
+/* Estilos para los campos del formulario */
+.form-group {
+    margin-bottom: 20px;
+    overflow: hidden;
+    /* para contener los elementos flotantes */
+}
+
+.form-group label {
+    float: left;
+    /*labels a la izquierda */
+    width: 15%;
+    /* ancho columna izquierda */
+    margin-right: 5%;
+    /* separación  columna izquierda y derecha */
+    text-align: right;
+    /* alineación del texto a la derecha */
+    font-size: 14px;
+
+    background-color: #fefefe;
+    padding: 8px;
+    /* añadir padding */
+    box-sizing: border-box;
+    /* para que el padding no afecte el ancho total */
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    padding: 8px 16px;
+    width: 75%;
+    margin-left: 0%;
+    display: block;
+    float: left;
+    margin-right: 5%;
+    /* separación entre la columna izquierda y derecha */
+    text-align: left;
+    /* alineación del texto a la derecha */
+}
+
+
+fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.forgroupBolean {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.forgroupBolean label {
+    font-size: 12px;
+    border-radius: 5px;
+    background-color: #fefefe;
+    padding: 5px 10px;
+    box-sizing: border-box;
+}
+
+.BolRegButton {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.verdatos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00bcd4;
+
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+/*Para moviles*/
+@media screen and (max-width: 768px) {
+
+    .BotnSone,
+    .BotnSTwoo,
+    .BotnSTree,
+    .BotnSFour {
+        width: 50%;
+        float: none;
+        margin-bottom: 10px;
+    }
+}
+
+
+.permission-button, .cancel-button, .actualizar-button {
+    color: #fff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, border 0.3s;
+}
+
+/* Estilos específicos para el botón de Eliminar */
+.actualizar-button {
+    background-color: #ffffff; /* Blanco */
+    color: #000000; /* Negro */
+    border: 1px solid #000000; /* Borde negro */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Estilos específicos para el botón de Agregar */
+.cancel-button {
+    background-color: #333; /* Negro */
+    color: #ffffff; /* Blanco */
+    border: 1px solid #000000; /* Borde negro */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Estilos específicos para el botón de Actualizar */
+.permission-button {
+    background-color: #0dcaf0; /* Azul */
+    color: #ffffff; /* Blanco */
+    border: 1px solid #007bff; /* Borde azul */
+    border-radius: 5px; /* Bordes redondeados */
+}
+
+/* Efecto de hover para todos los botones */
+.permission-button:hover, .cancel-button:hover, .actualizar-button:hover {
+    background-color: #ddd; /* Gris oscuro */
+    color: #000000; /* Negro */
+    border: 1px solid #000000; /* Borde negro */
+} 

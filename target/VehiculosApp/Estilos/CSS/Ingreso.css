@@ -1,0 +1,132 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 2 dic 2023, 07:28:38
+    Author     : elijo
+*/
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.user-info {
+    width: 180px; /* Ancho fijo */
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-right: 20px;
+    overflow: hidden; /* Evitar que el contenido se desborde */
+}
+
+
+.user-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.user-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 14px;
+    border-radius: 5px;
+    background-color: #fefefe;
+    padding: 8px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.info-label {
+    font-size: 12px;
+    margin-right: 5px;
+}
+
+span {
+    font-size: 12px;
+}
+
+.tables-container {
+    flex-grow: 1;
+    overflow-x: auto;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.Tablas {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid #ccc;
+    font-size: 12px;
+    max-width: 150px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+th {
+    background-color: #6ddff0;
+    color: #fff;
+    text-align: center;
+}
+
+th.pintar-header {
+    background-color: #ccc;
+}
+
+.options-button {
+    max-width: 100px;
+    padding: 8px;
+    background-color: #6ddff0;
+    text-decoration: none;
+    color: #333;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.options-button:hover {
+    background-color: #4cbbe8;
+}

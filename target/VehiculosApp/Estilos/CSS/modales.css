@@ -1,0 +1,98 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 20-dic-2023, 17:07:40
+    Author     : Usuario
+*/
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    padding: 20px;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+  }
+
+/* Estilos para el contenido del modal */
+.modal-content {
+    background-color: #fefefe;
+    padding: 20px;
+    border-radius: 5px;
+    max-width: 500px;
+    width: 90%;
+    margin: auto; /* Añadido para centrar horizontalmente */
+}
+
+
+
+/* Estilos para los campos del formulario en el modal */
+.modal-content label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Estilos para los botones dentro del modal */
+.modal-content .SaveCanbutton {
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-content .save-button,
+.modal-content .cancel-button,
+.modal-content .close-button {
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+}
+
+.modal-content .save-button {
+    background-color: #00bcd4;
+}
+
+.modal-content .cancel-button {
+    background-color: #e91e63;
+}
+
+.modal-content .close-button {
+    background-color: #df1818;
+}
+
+/* Estilos para la etiqueta de cierre en el modal */
+.modal-content .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-content .close:hover,
+.modal-content .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}

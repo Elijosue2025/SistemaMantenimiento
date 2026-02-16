@@ -67,6 +67,11 @@
                                 <i class="fas fa-wrench"></i> <span class="align-middle">Mantenimientos</span>
                             </a>
                         </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link" href="${pageContext.request.contextPath}/ReportesServlet" target="iframeContent">
+                                <i class="fas fa-chart-bar"></i> <span class="align-middle">Reportes</span>
+                            </a>
+                        </li>
                     </ul>
                 </div>
             </nav>

@@ -4,12 +4,15 @@
         <servlet-name>ConductorServlet</servlet-name>
         <servlet-class>controlador.ConductorServlet</servlet-class>
     </servlet>
+    <servlet>
+        <servlet-name>ReportesServlet</servlet-name>
+        <servlet-class>controlador.ReportesServlet</servlet-class>
+    </servlet>
     <servlet-mapping>
         <servlet-name>ConductorServlet</servlet-name>
         <url-pattern>/ConductorServlet</url-pattern>
     </servlet-mapping>
-    
-     <servlet>
+    <servlet>
         <servlet-name>VehiculoServelet</servlet-name>
         <servlet-class>controlador.VehiculoServelet</servlet-class>
     </servlet>
@@ -17,7 +20,6 @@
         <servlet-name>VehiculoServelet</servlet-name>
         <url-pattern>/VehiculoServelet</url-pattern>
     </servlet-mapping>
-    
     <servlet>
         <servlet-name>TecnicoServelet</servlet-name>
         <servlet-class>controlador.TecnicoServelet</servlet-class>
@@ -26,7 +28,6 @@
         <servlet-name>TecnicoServelet</servlet-name>
         <url-pattern>/TecnicoServelet</url-pattern>
     </servlet-mapping>
-    
     <servlet>
         <servlet-name>MantenimientoServlet</servlet-name>
         <servlet-class>controlador.MantenimientoServlet</servlet-class>
@@ -34,6 +35,10 @@
     <servlet-mapping>
         <servlet-name>MantenimientoServlet</servlet-name>
         <url-pattern>/MantenimientoServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>ReportesServlet</servlet-name>
+        <url-pattern>/ReportesServlet</url-pattern>
     </servlet-mapping>
     <session-config>
         <session-timeout>
